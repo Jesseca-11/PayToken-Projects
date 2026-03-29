@@ -1,0 +1,37 @@
+@use 'variable' as *;
+
+
+@mixin mobile {
+    @media(max-width: #{$bp-mobile}){
+        @content;
+    }
+}
+
+@mixin buttons($bg, $color: var(--text-white) ){
+    padding: 15px 30px;
+  border-radius: 50px;
+  border: none;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  background-color: $bg;
+  color: var(--text-white);
+
+    &:hover{
+        transform: translateY(-2px);
+    }
+}
+
+@mixin flex-center($direction: row, $gap: 0){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: $direction;
+    @if $gap !=0 {gap: $gap;}
+}
+@mixin grid-cols($cols, $gap: 0 ){
+    display: grid;
+    grid-template-columns: $cols;
+    @if $gap !=0 {gap: $gap;}
+}

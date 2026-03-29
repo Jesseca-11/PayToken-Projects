@@ -1,0 +1,24 @@
+:root {
+  --container-width: 1300px;
+  --primary-color: #3b5d50;
+  --secondary-color: #e9ecef;
+  --footer-background: #f8f9fa;
+  --text-white: #fff;
+  --text-gray: #6c757d;
+  --text-black: #2f2f2f;
+  --padding-inline: clamp(20px, 5vw, 60px);
+  --warning-color: #f9bf29;
+  --font-size-sm: clamp(14px, 1.2vw, 16px);
+  --font-size-md: clamp(22px, 2.5vw, 32px);
+  --font-size-lg: clamp(32px, 4vw, 48px);
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "inter", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  line-height: 1.6;
+  background: var(--secondary-color);
+}

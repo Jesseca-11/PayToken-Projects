@@ -1,0 +1,20 @@
+@keyframes navBounce{
+    0% {
+        transform: translateY(-30%);
+    }
+    55% {transform: translateY(8px);}
+    75% {transform: translateY(-4px);}
+    90% {transform: translateY(2px);}
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes logoSpin{
+    from{
+        transform: rotate(360deg);
+    }
+    to{
+        transform: rotate(0deg);
+    }
+}
