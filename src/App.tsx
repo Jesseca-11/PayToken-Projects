@@ -7,6 +7,8 @@ import About from "./pages/about";
 import Services from "./pages/services";
 import Blogs from "./pages/blogs";
 import Blog from "./pages/blog";
+import Login from "./pages/Login";
+import Signup from "./pages/Signup";
 
 function App() {
   return (
@@ -17,7 +19,9 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/blog" element={<Blogs />} />
-        <Route path="/blog/:blog" element={<Blog />} />
+        <Route path="/blog/:id" element={<Blog />} />
+        <Route path="/login" element={<Login />}/>
+        <Route path="/signup" element={<Signup />}  />
       </Routes>
       <Footer />
     </div>
